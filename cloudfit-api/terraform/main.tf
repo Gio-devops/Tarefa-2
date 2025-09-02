@@ -62,7 +62,7 @@ resource "aws_instance" "web_server" {
               #!/bin/bash
               sudo apt-get update
               sudo apt-get install -y python3-pip git
-              git clone https://github.com/gio-devops/cloudfit-api.git /home/ubuntu/app
+              git clone https://github.com/Gio-devops/Cloudfit-api.git /home/ubuntu/app
               cd /home/ubuntu/app
               sudo pip3 install -r app/requirements.txt
               sudo python3 app/main.py
