@@ -97,8 +97,8 @@ O arquivo `.github/workflows/ci-cd.yml` define nosso pipeline de integração e 
       - **Checkout:** Baixa o código do repositório.
       - **Setup Python:** Prepara o ambiente com a versão correta do Python.
       - **Install Dependencies:** Instala as bibliotecas listadas no `app/requirements.txt`.
-      - **Run Tests:** Executa os testes automatizados (`pytest app/test_main.py`) para garantir que a aplicação funciona como esperado.
+      - **Run Tests:** Executa os testes automatizados (`pytest app/main.py`) para garantir que a aplicação funciona como esperado.
 
-    - **`deploy` (Simulado)**:
+    - **`deploy`**:
       - **Dependência:** Este job só é executado se o job `build-and-test` for concluído com sucesso.
       - **Simulação:** Imprime mensagens no console que simulam um processo de deploy em um ambiente de produção. Em um cenário real, este job conteria passos para se conectar à instância EC2, baixar a nova versão do código e reiniciar o serviço da aplicação.
